@@ -1,0 +1,12 @@
+# Verified non-secrets (2026-12-31 triage): PostHog phc_ public project key,
+# Discord client ID, test-fixture JWT. Fingerprints only, no values.
+189ba1867f315237a475afb1db1b6d46bfda89fc:nanoclaw-v2/.claude/skills/migrate-from-v1/SKILL.md:discord-client-id:64
+189ba1867f315237a475afb1db1b6d46bfda89fc:nanoclaw-v2/.claude/skills/migrate-nanoclaw/diagnostics.md:generic-api-key:16
+189ba1867f315237a475afb1db1b6d46bfda89fc:nanoclaw-v2/.claude/skills/update-nanoclaw/diagnostics.md:generic-api-key:17
+3f84b4bbdeeb0e6b54d756a7a07df3610f1a588b:.claude/skills/migrate-from-v1/SKILL.md:discord-client-id:64
+3f84b4bbdeeb0e6b54d756a7a07df3610f1a588b:.claude/skills/migrate-nanoclaw/diagnostics.md:generic-api-key:16
+3f84b4bbdeeb0e6b54d756a7a07df3610f1a588b:.claude/skills/update-nanoclaw/diagnostics.md:generic-api-key:17
+3f84b4bbdeeb0e6b54d756a7a07df3610f1a588b:setup/lib/diagnostics.sh:generic-api-key:13
+3f84b4bbdeeb0e6b54d756a7a07df3610f1a588b:setup/lib/diagnostics.ts:generic-api-key:13
+6592fee16b5920069dfe6f200d17a035da103657:repomix-output.xml:generic-api-key:10164
+84b1e68245aac6b6db0aee25d6e97a0567c92764:src/cloud/logging/logging.test.ts:jwt:32

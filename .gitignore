@@ -296,6 +296,7 @@ coverage/
 !.agents/handoffs/**
 !.gitignore
 !.gitattributes
+!.gitleaksignore
 !.gitmodules
 !.editorconfig
 !.nvmrc
